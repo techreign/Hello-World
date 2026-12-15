@@ -1,0 +1,13 @@
+
+# added by Skim
+.env
+.env.*
+*.pem
+*.key
+node_modules/
+__pycache__/
+.venv/
+venv/
+dist/
+.DS_Store
+claude.log.jsonl
